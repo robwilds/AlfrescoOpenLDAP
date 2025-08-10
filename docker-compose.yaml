@@ -1,0 +1,19 @@
+version: '2'
+services:
+  ldap:
+    image: osixia/openldap:1.5.0
+    container_name: ldap
+    environment:
+      - LDAP_ORGANISATION=alfrescoorg
+      - LDAP_DOMAIN=localhost
+      - LDAP_ADMIN_PASSWORD=admin
+      - LDAP_CONFIG_PASSWORD=config
+      - LDAP_RFC2307BIS_SCHEMA=true
+      - LDAP_REMOVE_CONFIG_AFTER_SETUP=true
+      - LDAP_TLS_VERIFY_CLIENT=never
+    volumes:
+      - ./data/services/ldap/ldap_db:/var/lib/ldap
+      - ./data/services/ldap/ldap_config:/etc/ldap/slapd.d
+    ports:
+        - 389:389
+        - 636:636

@@ -1,0 +1,32 @@
+# AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
+# CRC32 91a6d764
+dn: olcDatabase={1}mdb
+objectClass: olcDatabaseConfig
+objectClass: olcMdbConfig
+olcDatabase: {1}mdb
+olcDbDirectory: /var/lib/ldap
+olcSuffix: dc=localhost
+olcLastMod: TRUE
+olcRootDN: cn=admin,dc=localhost
+olcRootPW:: e1NTSEF9UkwzUjJyR0MwRzkxWTF1c2dsa2lraStmOFA1YXB6TGI=
+olcDbCheckpoint: 512 30
+olcDbMaxSize: 1073741824
+structuralObjectClass: olcMdbConfig
+entryUUID: 66068bc4-0a1c-1040-962a-8f243a3a13ca
+creatorsName: cn=admin,cn=config
+createTimestamp: 20250810095907Z
+olcAccess: {0}to * by dn.exact=gidNumber=0+uidNumber=0,cn=peercred,cn=extern
+ al,cn=auth manage by * break
+olcAccess: {1}to attrs=userPassword,shadowLastChange by self write by dn="cn
+ =admin,dc=localhost" write by anonymous auth by * none
+olcAccess: {2}to * by self read by dn="cn=admin,dc=localhost" write by * non
+ e
+olcDbIndex: uid eq
+olcDbIndex: mail eq
+olcDbIndex: memberOf eq
+olcDbIndex: entryCSN eq
+olcDbIndex: entryUUID eq
+olcDbIndex: objectClass eq
+entryCSN: 20250810095907.306691Z#000000#000#000000
+modifiersName: gidNumber=0+uidNumber=0,cn=peercred,cn=external,cn=auth
+modifyTimestamp: 20250810095907Z
