@@ -1,0 +1,8 @@
+login to ldapadmin with cn=admin,dc=localhost with password admin
+
+make sure dc=localhost has posixGroup added as atrribute
+
+
+ldapadd -x -H ldap://localhost -D "cn=admin,dc=localhost" -f /tmp/user.ldif -W
+
+ldapwhoami -vvv -h ldap://openldap:389 -p 389 -D 'uid=admin,ou=people,dc=localhost' -x -W
